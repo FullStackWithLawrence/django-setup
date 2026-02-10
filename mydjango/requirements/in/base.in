@@ -1,0 +1,14 @@
+# -----------------------------------------------------------------------------
+# written by: Lawrence McDaniel
+#             https://lawrencemcdaniel.com
+#
+# usage: developer support packages for code syntax and type checking, testing,
+#        formatting, security, quality, vanity, debugging, build & packaging
+#
+#       pip-compile mydjango/requirements/in/base.in --upgrade -o mydjango/requirements/base.txt
+# -----------------------------------------------------------------------------
+
+-r constraints.in
+
+social-auth-app-django                  # Social authentication for Django
+
